@@ -1,0 +1,1 @@
+<!doctype html><meta charset=utf-8><title>Loading</title><body style='background:#111;color:#fff;font-family:sans-serif;text-align:center;padding-top:20vh'>加载中…<script>(async()=>{let n=5,s='';for(let i=0;i<n;i++){s+=await(await fetch('part'+i+'.txt')).text();document.body.textContent='加载中 '+(i+1)+'/'+n}document.open();document.write(s);document.close()})()</script>
